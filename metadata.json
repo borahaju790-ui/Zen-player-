@@ -1,0 +1,6 @@
+{
+  "name": "AkaiPlay",
+  "description": "Offline-first anime video player with smart episode sorting, gesture controls, Google Drive 15 GB backup, and friend watch chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

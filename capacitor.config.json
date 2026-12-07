@@ -1,0 +1,8 @@
+{
+  "appId": "com.akaiplay.app",
+  "appName": "AkaiPlay",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
